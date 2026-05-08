@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-cairo: "Cairo", sans-serif;
+  --font-display: "Outfit", "Cairo", sans-serif;
+
+  /* Elegant Dark Palette */
+  --color-primary: #ffffff;
+  --color-secondary: #94a3b8; /* slate-400 */
+  --color-accent: #6366f1; /* indigo-500 */
+  --color-accent-hover: #4f46e5; /* indigo-600 */
+  --color-surface: #0f172a; /* slate-900 */
+  --color-background: #020617; /* slate-950 */
+  --color-border: #1e293b; /* slate-800 */
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-background text-primary selection:bg-accent/30;
+  }
+}
+

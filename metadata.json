@@ -1,0 +1,6 @@
+{
+  "name": "CH.B AI MCQ Generator",
+  "description": "An advanced AI-powered MCQ generator that analyzes documents (PDF, DOCX, TXT) and creates customized quizzes with detailed explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
